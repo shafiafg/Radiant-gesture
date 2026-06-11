@@ -1,0 +1,8 @@
+# Radiant Hand Overlay - Core Python Dependencies
+# Auto-installed cleanly by run.bat and run.sh launcher scripts.
+# Suitable for Windows, macOS, and Linux platforms.
+
+numpy>=1.20.0
+opencv-python>=4.5.0
+pygame>=2.5.0
+mediapipe>=0.10.0
